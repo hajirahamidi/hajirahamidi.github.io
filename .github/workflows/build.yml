@@ -1,1 +1,35 @@
+name: Auto-Build Archive Directory
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'diary/**'
+      - 'research/**'
+      - 'build.py'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Run build.py
+        run: python build.py
+
+      - name: Commit updated index.html files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          git add index.html diary/index.html research/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update archive index" && git push)
 
