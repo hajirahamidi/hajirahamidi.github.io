@@ -1,0 +1,72 @@
+@font-face {
+  font-family: "CamingoCode";
+  src: url("CamingoCode-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body {
+  background-color: #000000 !important;
+  color: #33ff33;
+  font-family: "CamingoCode", "Courier New", Courier, monospace;
+  font-size: 15px;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 0 20px;
+  line-height: 1.5;
+}
+
+.banner {
+  text-align: center;
+  letter-spacing: 6px;
+  font-weight: normal;
+  font-size: 22px;
+  border-top: 2px solid #33ff33;
+  border-bottom: 2px solid #33ff33;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+a {
+  color: #ffff33;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: #33ff33;
+  color: #000000;
+}
+
+.nav {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.nav a {
+  margin: 0 10px;
+}
+
+table.directory {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table.directory th {
+  text-align: left;
+  border-bottom: 1px dashed #33ff33;
+  padding-bottom: 6px;
+  color: #ffffff;
+}
+
+table.directory td {
+  padding: 6px 10px 6px 0;
+  vertical-align: top;
+}
+
+.size {
+  color: #00cccc;
+  white-space: nowrap;
+}
+
+ 
